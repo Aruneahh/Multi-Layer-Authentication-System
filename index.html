@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-Layer Auth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Secure Login</h2>
+
+    <!-- Login Form -->
+    <div id="loginBox">
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password" onkeyup="checkStrength()">
+        <button onclick="login()">Login</button>
+        <p id="loginError"></p>
+        <p id="strength"></p>
+    </div>
+
+    <!-- OTP Section -->
+    <div id="otpBox" style="display:none;">
+        <p>Enter OTP sent to your device</p>
+        <input type="text" id="otpInput" placeholder="Enter OTP">
+        <button onclick="verifyOTP()">Verify OTP</button>
+        <p id="otpError"></p>
+        <p id="timer"></p>
+        <button onclick="resendOTP()">Resend OTP</button>
+    </div>
+
+    <!-- Success -->
+    <div id="successBox" style="display:none;">
+        <h3>Login Successful 🎉</h3>
+    </div>
+</div>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<script src="script.js"></script>
+</body>
+</html>
